@@ -9,18 +9,21 @@ jobs:
         run: echo "cloning the code"
         
   build:
+    needs: [code]
     runs-on: ubuntu-latest
     steps:
     - name: build the code
       run: echo "build the code using deockerfile"
       
   test:
+    needs: [build]
     runs-on: ubuntu-latest
     steps:
     - name: test the code
       run: echo "test the code"
       
   deploy:
+    needs: [build,test]
     runs-on: ubuntu-latest
     steps:
       - name: deploy the code

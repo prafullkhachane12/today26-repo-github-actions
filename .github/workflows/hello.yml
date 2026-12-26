@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
      - name: hello dosto
-       run: echo "hello dosto"
+       run: echo "hello dosto" && echo "good evening"
    
 
   

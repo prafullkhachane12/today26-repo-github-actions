@@ -1,4 +1,4 @@
-name: CICD1
+name: CICD
 on:
   push:
 jobs:
@@ -6,22 +6,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: clone the code
-        echo: "cloning the code"
+        run: echo "cloning the code"
         
   build:
     runs-on: ubuntu-latest
     steps:
     - name: build the code
-      echo: "build the code using deockerfile"
+      run: echo "build the code using deockerfile"
       
   test:
     runs-on: ubuntu-latest
     steps:
     - name: test the code
-      echo: "test the code"
+      run: echo "test the code"
       
   deploy:
     runs-on: ubuntu-latest
     steps:
       - name: deploy the code
-        echo: "deploy the code on eks"
+        run: echo "deploy the code on eks"

@@ -1,0 +1,26 @@
+name: CICD
+on:
+  push:
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: clone the code
+        echo: echo "cloning the code"
+        
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - name: build the code
+      echo: "build the code using deockerfile"
+      
+  test:
+    runs-on: ubuntu-latest
+    steps:
+    - name: test the code
+      echo: "test the code"
+      
+  deploy:
+    steps:
+      - name: deploy the code
+        echo: "deploy the code on eks"

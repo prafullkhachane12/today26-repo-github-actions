@@ -5,7 +5,7 @@ on:
 jobs:
   say-hello:
     runs-on: ubuntu-latest
- steps:
+   steps:
    - name: hello dosto
      run: echo "hello dosto"
    

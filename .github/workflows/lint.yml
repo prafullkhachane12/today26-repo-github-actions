@@ -1,0 +1,16 @@
+# what is the goal of this linter 
+# if someone chnages the code in this code so linter should check syantx
+# spellings, and format of code
+name: auto linter
+
+on: 
+  push: 
+   paths: "*.py"
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout the code
+        uses: actions/checkout@v7
+        
+        

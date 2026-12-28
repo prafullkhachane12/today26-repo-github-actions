@@ -9,9 +9,15 @@ on:
 jobs:
   code:
     runs-on: ubuntu-latest
+    # choecout the code into the runner
     steps:
       - name: checkout the code
         uses: actions/checkout@v7
+      # then install python with given verion
+      - name: install the python
+        uses: actions/setup-python@v5
+        with:
+          python-verion: '3.14'
         # this is install the linter
       - name: install the linter
         run: pip install ruff

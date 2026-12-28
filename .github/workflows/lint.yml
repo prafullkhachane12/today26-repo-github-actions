@@ -12,5 +12,9 @@ jobs:
     steps:
       - name: checkout the code
         uses: actions/checkout@v7
+        # this is install the linter
+      - name: install the linter
+        run: pip install ruff
+        
         
         

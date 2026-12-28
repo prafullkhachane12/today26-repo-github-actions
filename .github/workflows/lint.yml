@@ -15,6 +15,9 @@ jobs:
         # this is install the linter
       - name: install the linter
         run: pip install ruff
+
+      - name: check the code
+        run: ruff check .
         
         
         
